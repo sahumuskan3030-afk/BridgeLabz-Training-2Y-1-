@@ -5,7 +5,7 @@ public class basic {
         if(idx>10){
             return ;
         }
-        System.out.println(idx);
+        System.out.print("print"+idx);
         print(idx+1);
 
     }
@@ -15,11 +15,12 @@ public class basic {
             return ;
         }
         print(idx-1);
-        System.out.println(idx);
+        System.out.print(idx+" ");
     }
     public static void main(String[] args){
 
         print(10);
+        System.out.println();
         print1(0);
 
     }

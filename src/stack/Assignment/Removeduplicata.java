@@ -22,7 +22,7 @@ public class Removeduplicata {
         return sb.reverse().toString();
     }
     static void main() {
-        String s="abdcba";
+        String s="abbcba";
         System.out.println(remove(s));
     }
 }
